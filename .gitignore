@@ -1,0 +1,15 @@
+# Daily output folders (YYYY-MM-DD/)
+[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]/
+*.log
+__pycache__/
+*.pyc
+
+# Local Claude settings
+.claude/
+
+# Environment files
+.env
+*.env
+
+# Real plist files (commit only the .example template)
+*.plist
